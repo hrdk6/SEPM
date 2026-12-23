@@ -1,0 +1,5 @@
+# Source lecture & question paper PDFs (kept local, excluded from web deployment)
+*.pdf
+.vercel
+.DS_Store
+Thumbs.db

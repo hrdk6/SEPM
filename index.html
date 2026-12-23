@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>BCS501 SEPM Exam Study Guide (2026–27 Syllabus) — BMSIT&amp;M</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&family=IBM+Plex+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/styles.css">
+</head>
+<body>
+  <header class="topbar">
+    <button type="button" class="icon-btn mobile-menu-btn" id="mobileMenuBtn" aria-label="Toggle topics menu">Topics</button>
+
+    <a class="brand" data-view="guide" role="button" tabindex="0">
+      <div class="brand-mark">501</div>
+      <div class="brand-text">
+        <span class="brand-title">SEPM Exam Handbook</span>
+        <span class="brand-sub">BCS501 (2026–27 Syllabus)</span>
+      </div>
+    </a>
+
+    <nav class="nav-tabs" aria-label="Primary sections">
+      <button type="button" class="nav-tab active" data-view="guide">Study Guide</button>
+      <button type="button" class="nav-tab" data-view="pyq">Solved PYQs <span class="nav-count" id="pyqCount">0</span></button>
+      <button type="button" class="nav-tab" data-view="atlas">Diagram Atlas <span class="nav-count" id="diagCount">0</span></button>
+      <button type="button" class="nav-tab" data-view="syllabus">Syllabus Map</button>
+    </nav>
+
+    <div class="topbar-spacer"></div>
+
+    <div class="search-wrap">
+      <input type="search" id="searchInput" class="search-input" placeholder="Search topics, PYQs, diagrams..." aria-label="Search study guide">
+      <span class="search-kbd">/</span>
+    </div>
+
+    <button type="button" class="icon-btn" id="themeToggle" title="Toggle Night Study Mode">Night study</button>
+    <button type="button" class="icon-btn" id="printBtn" title="Print clean exam sheet">Print</button>
+  </header>
+
+  <div class="shell" id="shell">
+    <aside class="sidebar" id="sidebar" aria-label="Module and topic navigation"></aside>
+    <main class="main" id="mainContent"></main>
+  </div>
+
+  <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Expanded blueprint diagram">
+    <div class="lightbox-inner diag-card" id="lightboxInner"></div>
+  </div>
+
+  <!-- Classic script tags (no ES modules / fetch) so double-clicking index.html works 100% offline over file:// -->
+  <script defer src="assets/diagrams-1.js"></script>
+  <script defer src="assets/diagrams-2.js"></script>
+  <script defer src="assets/diagrams-3.js"></script>
+  <script defer src="assets/data-m1.js"></script>
+  <script defer src="assets/data-m2.js"></script>
+  <script defer src="assets/data-m3.js"></script>
+  <script defer src="assets/data-m4.js"></script>
+  <script defer src="assets/data-m5.js"></script>
+  <script defer src="assets/data-pyq.js"></script>
+  <script defer src="assets/app.js"></script>
+</body>
+</html>
